@@ -75,9 +75,9 @@ IEEE International Conference on Robotics and Automation (2025 / 2026 / 2027)
 IEEE Transactions on Multimedia  
 IEEE Robotics and Automation Letters  
 IEEE Transactions on Intelligent Vehicles  
-Knowledge-Based Systems  
-Pattern Recognition  
-Neural Networks     
+Knowledge-Based Systems 
+Pattern Recognition 
+Neural Networks 
 </details>
 
 **Video:**
